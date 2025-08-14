@@ -1,0 +1,15 @@
+[package]
+name = "Stacks_Wallet_Simulator_for_Students"
+version = "1.0.0"
+authors = []
+
+[addresses]
+MyModule = '0xd3b6e1da6dfaea607c54c509bfa828a204d1598005db06fe538ef9423cb56c93'
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]
